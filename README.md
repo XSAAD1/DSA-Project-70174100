@@ -31,10 +31,6 @@ https://eventora-ds-project.onrender.com
 
 ### 2. Demo Video
 
-Watch the complete demonstration of Eventora, including its interface, features, data structures, and algorithms.
-
-**(Eventora_DSA_Project_Demo.mp4.mp4)**
-
 ### 3. GitHub Repository
 
 Explore the complete source code, application files, unit tests, and project documentation.
