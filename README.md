@@ -128,6 +128,9 @@ Keep the terminal open while using the application.
 **Hosted Application:**  
 https://eventora-ds-project.onrender.com
 
+## Video demo 
+https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4.mp4
+
 **GitHub Repository:**  
 https://github.com/XSAAD1/DSA-Project-70174100
 
