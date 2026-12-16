@@ -20,6 +20,27 @@ The application demonstrates the practical implementation of manually developed 
 - **Programming Language:** Python
 - **Frontend:** HTML, CSS, JavaScript
 
+## Project Links
+
+### 1. Live Application
+
+Explore and interact with the deployed Eventora application.
+
+**Live Website:**  
+https://eventora-ds-project.onrender.com
+
+### 2. Demo Video
+
+Watch the complete demonstration of Eventora, including its interface, features, data structures, and algorithms.
+
+**[Watch Eventora – DSA Project Demo](https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4)**
+
+### 3. GitHub Repository
+
+Explore the complete source code, application files, unit tests, and project documentation.
+
+**[View GitHub Repository – DSA-Project-70174100](https://github.com/XSAAD1/DSA-Project-70174100)**
+
 ## Key Features
 
 - Responsive and modern interface for desktop and mobile browsers.
@@ -61,7 +82,6 @@ The application demonstrates the practical implementation of manually developed 
 
 Let:
 - `n` = number of events
-- `h` = AVL Tree height
 - `m` = length of a Trie query
 - `V` = number of graph vertices
 - `E` = number of graph edges
@@ -95,10 +115,11 @@ No external database is used. Application data is stored in memory for this acad
 ## How to Run Locally
 
 ### Requirements
+
 - Python 3.10 or newer.
 - A modern web browser such as Google Chrome.
 
-### Steps
+### Installation Steps
 
 1. Clone or download this repository.
 2. Extract the project folder if downloaded as a ZIP file.
@@ -123,16 +144,17 @@ http://localhost:8000
 
 Keep the terminal open while using the application.
 
-## Live Demo
+## Running Tests
 
-**Hosted Application:**  
-https://eventora-ds-project.onrender.com
+Eventora includes unit tests to verify the implementation of its data structures and algorithms.
 
-## Video demo:**
-https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4.mp4
+Run the tests using Python's built-in unittest framework:
 
-**GitHub Repository:**  
-https://github.com/XSAAD1/DSA-Project-70174100
+```bash
+python -m unittest discover -s tests -v
+```
+
+This command discovers and executes the test cases inside the `tests` directory and displays their results in the terminal.
 
 ## Deployment
 
@@ -171,20 +193,18 @@ The following sequence can be used during the project presentation:
 8. Open the DS Lab and demonstrate BFS, DFS, and Dijkstra.
 9. Explain the data structures and their time complexities.
 
-## Running Tests
-
-To execute the project's unit tests, run:
-
-```bash
-python -m unittest discover -s tests -v
-```
-
 ## Project Source Code
 
 All source files, application assets, test files, and documentation required for the project are available in this public GitHub repository.
 
-**Developed by:**  
-Muhammad Saad — 70174100  
-Eman Munawar — 70180852
+**Developed By:**
 
-**Eventora — Bringing Data Structures to Real-World Applications.**
+- Muhammad Saad — 70174100
+- Eman Munawar — 70180852
+
+**University:** University of Lahore  
+**Program:** BS Computer Science
+
+---
+
+*Eventora — Bringing Data Structures to Real-World Applications.*
