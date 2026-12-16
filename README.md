@@ -33,7 +33,7 @@ https://eventora-ds-project.onrender.com
 
 Watch the complete demonstration of Eventora, including its interface, features, data structures, and algorithms.
 
-**[Watch Eventora – DSA Project Demo](https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4)**
+**(https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4)**
 
 ### 3. GitHub Repository
 
