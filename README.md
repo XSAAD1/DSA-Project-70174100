@@ -30,6 +30,7 @@ Explore and interact with the deployed Eventora application.
 https://eventora-ds-project.onrender.com
 
 ### 2. Demo Video
+**https://github.com/XSAAD1/DSA-Project-70174100/blob/main/Eventora_DSA_Project_Demo.mp4.mp4**
 
 ### 3. GitHub Repository
 
